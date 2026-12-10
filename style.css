@@ -897,3 +897,34 @@ body.dark-mode .answer-option:disabled {
 body.dark-mode .quiz-question {
     color: #ffffff;
 }
+
+/* Back To Top - Dark Mode */
+body.dark-mode #backToTop {
+    color: #ffffff !important;
+}
+
+/* Fix Footer in Dark Mode */
+body.dark-mode footer {
+    background-color: #111827 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode footer p,
+body.dark-mode footer h2,
+body.dark-mode footer h3,
+body.dark-mode footer span {
+    color: #ffffff !important;
+}
+
+body.dark-mode footer a {
+    color: #5eead4 !important;
+}
+
+
+/* Fix button visibility in dark mode */
+body.dark-mode #darkModeBtn,
+body.dark-mode #backToTop {
+    color: #ffffff !important;
+    background-color: #1e293b !important;
+    border-color: #64748b !important;
+}
